@@ -1,0 +1,426 @@
+@keyframes loaderRotate {
+
+    from {
+
+        transform: rotate(0deg);
+
+    }
+
+    to {
+
+        transform: rotate(360deg);
+
+    }
+
+}
+
+@keyframes loaderRotateReverse {
+
+    from {
+
+        transform: rotate(360deg);
+
+    }
+
+    to {
+
+        transform: rotate(0deg);
+
+    }
+
+}
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+
+    }
+
+    to {
+
+        opacity: 1;
+
+    }
+
+}
+
+@keyframes fadeOut {
+
+    from {
+
+        opacity: 1;
+
+    }
+
+    to {
+
+        opacity: 0;
+
+    }
+
+}
+
+@keyframes cardFloat {
+
+    0% {
+
+        transform: translateY(0px);
+
+    }
+
+    50% {
+
+        transform: translateY(-12px);
+
+    }
+
+    100% {
+
+        transform: translateY(0px);
+
+    }
+
+}
+
+@keyframes titleGlow {
+
+    0% {
+
+        text-shadow:
+
+            0 0 10px rgba(255,0,90,.4);
+
+    }
+
+    50% {
+
+        text-shadow:
+
+            0 0 25px rgba(255,0,90,.8),
+
+            0 0 60px rgba(255,0,90,.4);
+
+    }
+
+    100% {
+
+        text-shadow:
+
+            0 0 10px rgba(255,0,90,.4);
+
+    }
+
+}
+
+@keyframes buttonGlow {
+
+    0% {
+
+        box-shadow:
+
+            0 0 0 rgba(255,0,90,0);
+
+    }
+
+    50% {
+
+        box-shadow:
+
+            0 0 35px rgba(255,0,90,.5);
+
+    }
+
+    100% {
+
+        box-shadow:
+
+            0 0 0 rgba(255,0,90,0);
+
+    }
+
+}
+
+@keyframes heartFall {
+
+    from {
+
+        transform:
+
+            translateY(-120px)
+
+            rotate(0deg);
+
+        opacity: 0;
+
+    }
+
+    15% {
+
+        opacity: 1;
+
+    }
+
+    100% {
+
+        transform:
+
+            translateY(110vh)
+
+            rotate(360deg);
+
+        opacity: 0;
+
+    }
+
+}
+
+@keyframes loveFall {
+
+    from {
+
+        transform:
+
+            translateY(-100px);
+
+        opacity: 0;
+
+    }
+
+    15% {
+
+        opacity: 1;
+
+    }
+
+    100% {
+
+        transform:
+
+            translateY(110vh);
+
+        opacity: 0;
+
+    }
+
+}
+
+.glassCard {
+
+    animation:
+
+        cardFloat 6s ease-in-out infinite;
+
+}
+
+.title {
+
+    animation:
+
+        titleGlow 3s infinite;
+
+}
+
+#continueButton {
+
+    animation:
+
+        buttonGlow 3s infinite;
+
+}
+@keyframes inputFadeUp {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(25px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+@keyframes zoomIn {
+
+    from {
+
+        opacity: 0;
+
+        transform: scale(.85);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: scale(1);
+
+    }
+
+}
+
+@keyframes zoomOut {
+
+    from {
+
+        opacity: 1;
+
+        transform: scale(1);
+
+    }
+
+    to {
+
+        opacity: 0;
+
+        transform: scale(1.15);
+
+    }
+
+}
+
+@keyframes pulseText {
+
+    0% {
+
+        transform: scale(1);
+
+    }
+
+    50% {
+
+        transform: scale(1.04);
+
+    }
+
+    100% {
+
+        transform: scale(1);
+
+    }
+
+}
+
+@keyframes blinkText {
+
+    0% {
+
+        opacity: 1;
+
+    }
+
+    50% {
+
+        opacity: .45;
+
+    }
+
+    100% {
+
+        opacity: 1;
+
+    }
+
+}
+
+@keyframes glowBackground {
+
+    0% {
+
+        filter: brightness(1);
+
+    }
+
+    50% {
+
+        filter: brightness(1.2);
+
+    }
+
+    100% {
+
+        filter: brightness(1);
+
+    }
+
+}
+
+.inputArea {
+
+    animation:
+
+        inputFadeUp .7s ease;
+
+}
+
+.loadingContainer {
+
+    animation:
+
+        zoomIn .8s ease;
+
+}
+
+.transitionText {
+
+    animation:
+
+        pulseText 1.5s infinite,
+
+        blinkText .8s infinite;
+
+}
+
+#backgroundGlow {
+
+    animation:
+
+        glowBackground 6s ease-in-out infinite;
+
+}
+
+.loveCenter {
+
+    animation:
+
+        zoomIn 1.2s ease;
+
+}
+
+#loveTitle {
+
+    animation:
+
+        pulseText 2s infinite,
+
+        titleGlow 2.5s infinite;
+
+}
+
+#lovePerson {
+
+    animation:
+
+        fadeIn 1.5s ease;
+
+}
+
+.loveText {
+
+    animation-name: loveFall;
+
+    animation-timing-function: linear;
+
+    animation-iteration-count: 1;
+
+}

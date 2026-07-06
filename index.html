@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        http-equiv="X-UA-Compatible"
+        content="IE=edge"
+    >
+
+    <title>
+        Surprise
+    </title>
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/animation.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="css/responsive.css"
+    >
+
+</head>
+
+<body>
+
+    <canvas id="backgroundCanvas"></canvas>
+
+    <div id="backgroundGlow"></div>
+
+    <main id="app">
+
+        <section
+            id="welcomePage"
+            class="page active"
+        >
+
+            <div class="glassCard">
+
+                <div class="logoArea">
+
+                    <div class="logoCircle">
+
+                        ❤
+
+                    </div>
+
+                </div>
+
+                <h1 class="title">
+
+                    Welcome
+
+                </h1>
+
+                <p class="subtitle">
+
+                    Every beautiful story begins with two beautiful names.
+
+                </p>
+
+                <div class="inputArea">
+
+                    <label>
+                
+                        Her / His Name
+                
+                    </label>
+                
+                    <input
+                        type="text"
+                        id="loveName"
+                        autocomplete="off"
+                        spellcheck="false"
+                        placeholder="Enter Name"
+                    >
+                
+                </div>
+
+                
+
+                <button id="continueButton">
+
+                    Continue
+
+                </button>
+
+            </div>
+
+        </section>        <section
+        id="loadingPage"
+        class="page"
+    >
+
+        <div class="loadingContainer">
+
+            <div class="loader">
+
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </div>
+
+            <h2 class="loadingTitle">
+
+                Preparing Something Special...
+
+            </h2>
+
+            <div class="loadingBar">
+
+                <div
+                    class="loadingProgress"
+                    id="loadingProgress"
+                ></div>
+
+            </div>
+
+            <p
+                class="loadingPercent"
+                id="loadingPercent"
+            >
+
+                0%
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <section
+        id="transitionPage"
+        class="page"
+    >
+
+        <div class="transitionOverlay"></div>
+
+        <div class="transitionText">
+
+            بنظرت تونستم زمان بخرم تا هکت کنم؟
+
+        </div>
+
+    </section>
+
+    <section
+        id="lovePage"
+        class="page"
+    >
+
+        <div id="loveRain"></div>
+
+        
+
+    </section>
+
+</main>
+
+<script src="js/hearts.js"></script>
+
+<script src="js/loading.js"></script>
+
+<script src="js/transition.js"></script>
+
+<script src="js/rain.js"></script>
+
+<script src="js/app.js"></script>
+
+</body>
+
+</html>
